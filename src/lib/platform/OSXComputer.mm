@@ -1235,7 +1235,7 @@ bool OSXComputer::onHotKey(EventRef event) const
   return true;
 }
 
-ButtonID OSXComputer::mapDeskflowButtonToMac(uint16_t button) const
+ButtonID OSXComputer::mapDeskflowButtonToMac(uint16_t button)
 {
   switch (button) {
   case 1:
@@ -1253,7 +1253,7 @@ ButtonID OSXComputer::mapDeskflowButtonToMac(uint16_t button) const
   }
 }
 
-ButtonID OSXComputer::mapMacButtonToDeskflow(uint16_t macButton) const
+ButtonID OSXComputer::mapMacButtonToDeskflow(uint16_t macButton)
 {
   switch (macButton) {
   case 1:
