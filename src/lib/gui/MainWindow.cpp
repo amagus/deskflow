@@ -698,6 +698,9 @@ void MainWindow::setupTrayIcon()
   trayMenu->insertSeparator(m_actionMinimize);
   trayMenu->insertSeparator(m_actionTrayQuit);
   m_trayIcon->setContextMenu(trayMenu);
+#ifdef USING_MAC_OS_27_SDK
+  attachTrayMenuOnDemand(m_trayIcon, trayMenu);
+#endif
 
   setTrayIcon();
   m_trayIcon->show();
